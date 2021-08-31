@@ -1,0 +1,16 @@
+### List of test cases
+| ID  | Name | Description | Requirement |
+| ------------- | ------------- | ------------- | ------------- |
+| 1 | testNoMoreThan3RecipesAdd | Test adding recipe | Add a recipe |
+| 2 | testAddDuplicateRecipe | Test adding duplicate recipe | Add a recipe |
+| 3 | testDeleteANonexistentRecipe | Test deleting recipes that never exist | Delete a Recipe |
+| 4 | testDeleteRecipeThatExistent | Test deleting recipes that exist |  Delete a Recipe |
+| 5 | testEditANonexistentRecipe | Test editing recipes that non exist | Edit a Recipe |
+| 6 | testEditRecipeThatExistent | Test editing recipes that exist |  Edit a Recipe |
+| 7 | testRemoveIngredientsFromPurchaseBeverage | Test reducing ingredients from purchase beverage | Add Inventory |
+| 8 | testAddInventory | Test adding inventory | Add Inventory |
+| 9 | testAddInventoryException | Test adding negative number in inventory | Add Inventory |
+| 10 | testCheckInventory | Test checking inventory | Check Inventory |
+| 11 | testPurchaseBeverageWithoutEnoughMoney | Test buying beverage but not enough money | Purchase Beverage |
+| 12 | testPurchaseBeverageWithEnoughMoneyAndMore | Test buying beverage with enough money and more | Purchase Beverage |
+| 13 | testPurchaseBeverageWithoutEnoughIngredients | Test buying beverage but not enough ingredients | Purchase Beverage |
