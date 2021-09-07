@@ -17,8 +17,15 @@
 | 14 | testPurchaseBeverageWithoutBeverageInmenu | Test buying beverage that doesn't have on menu | Purchase Beverage |
 | 15 | testAddChocolateWithNonInteger | Test add chocolate in inventory with non integer |  |
 | 16 | testAddChocolateWithNegativeInteger | Test add chocolate in inventory with negative integer |  |
-| 17 |  |  |  |
-| 17 |  |  |  |
-| 17 |  |  |  |
-| 17 |  |  |  |
-| 17 |  |  |  |
+| 17 | testAddCoffeeWithNonInteger | Test add coffee in inventory with non integer |  |
+| 18 | testAddCoffeeWithNegativeInteger | Test add coffee in inventory with negative integer |  |
+| 19 | testAddMilkWithNonInteger | Test add milk in inventory with non integer |  |
+| 20 | testAddMilkWithNegativeInteger | Test add milk in inventory with negative integer |  |
+| 21 | testAddSugarWithNonInteger | Test add sugar in inventory with non integer |  |
+| 22 | testAddSugarWithNegativeInteger | Test add sugar in inventory with negative integer |  |
+| 23 | testAddSugarWithPositiveInteger | Test add sugar in inventory with positive integer |  |
+| 24 | testEnoughIngredients | Test check ingredients in inventory |  |
+| 25 | testSetChocolate | Test set chocolate in inventory |  |
+| 26 | testSetMilk | Test set milk in inventory |  |
+| 27 | testSetCoffee | Test set coffee in inventory |  |
+| 28 | testSetSugar | Test set sugar in inventory |  |
