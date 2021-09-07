@@ -14,3 +14,11 @@
 | 11 | testPurchaseBeverageWithoutEnoughMoney | Test buying beverage but not enough money | Purchase Beverage |
 | 12 | testPurchaseBeverageWithEnoughMoneyAndMore | Test buying beverage with enough money and more | Purchase Beverage |
 | 13 | testPurchaseBeverageWithoutEnoughIngredients | Test buying beverage but not enough ingredients | Purchase Beverage |
+| 14 | testPurchaseBeverageWithoutBeverageInmenu | Test buying beverage that doesn't have on menu | Purchase Beverage |
+| 15 | testAddChocolateWithNonInteger | Test add chocolate in inventory with non integer |  |
+| 16 | testAddChocolateWithNegativeInteger | Test add chocolate in inventory with negative integer |  |
+| 17 |  |  |  |
+| 17 |  |  |  |
+| 17 |  |  |  |
+| 17 |  |  |  |
+| 17 |  |  |  |
