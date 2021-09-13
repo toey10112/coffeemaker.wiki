@@ -29,3 +29,8 @@
 | 26 | testSetMilk | Test set milk in inventory |  |
 | 27 | testSetCoffee | Test set coffee in inventory |  |
 | 28 | testSetSugar | Test set sugar in inventory |  |
+| 29 | mockTestPurchaseBeverageWithoutEnoughMoney | Test buying beverage but not enough money |  |
+| 30 | mockTestPurchaseBeverageWithEnoughMoneyAndMoreAndEnoughIngredients| Test buying beverage with enough money and more |  |
+| 31 | mockTestPurchaseBeverageWithoutEnoughIngredients | Test buying beverage but not enough ingredients |  |
+| 32 | mockTestPurchaseBeverageWithoutBeverageInmenu | Test buying beverage that doesn't have on menu |  |
+| 33 | mockTestRemoveIngredientsFromPurchaseBeverage | Test reducing ingredients from purchase beverage |  |
